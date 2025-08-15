@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Browser Lock</title>
+  <style>
+    body { font-family: sans-serif; min-width: 200px; padding: 10px; }
+    button, input { width: 100%; padding: 8px; margin: 5px 0; }
+  </style>
+</head>
+<body>
+  <h2>Browser Lock</h2>
+  <button id="lockBtn">Lock Now</button>
+  <button id="unlockBtn">Unlock</button>
+  
+  <h3>Auto-lock Timer (minutes)</h3>
+  <input type="number" id="inactivityMins" min="1" value="5" />
+  <button id="saveTimer">Save Timer</button>
+
+  <h3>Set Unlock Code</h3>
+  <input type="password" id="newCode" placeholder="Enter new code" />
+  <button id="saveCode">Save Code</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
