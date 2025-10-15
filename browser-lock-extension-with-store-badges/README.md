@@ -1,6 +1,6 @@
 # 🔒 Browser Lock Extension
 
-[![Download Latest Release](https://img.shields.io/github/v/release/YOUR_USERNAME/browser-lock-extension?label=Download&style=for-the-badge)](https://github.com/YOUR_USERNAME/browser-lock-extension/releases/latest)
+[![Download Latest Release](https://img.shields.io/github/v/release/mrfosu5/browser-lock-extension?label=Download&style=for-the-badge)](https://github.com/mrfosu5/browser-lock-extension/releases/latest)
 
 A lightweight **browser security extension** that automatically locks all your tabs after a set period of inactivity.  
 Perfect for protecting your browsing session when you step away from your computer.
@@ -11,14 +11,14 @@ Perfect for protecting your browsing session when you step away from your comput
 
 ## 📥 Download
 
-➡ **[Download the latest release ZIP here](https://github.com/YOUR_USERNAME/browser-lock-extension/releases/latest)**  
+➡ **[Download the latest release ZIP here](https://github.com/mrfosu5/browser-lock-extension/releases/latest)**  
 Then unzip and load it into Chrome/Edge/Brave/Opera via `chrome://extensions` → **Load unpacked**.
 
 ## 🌐 Install from Browser Stores
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Install-blue?logo=google-chrome&logoColor=white&style=for-the-badge)](CHROME_WEB_STORE_LINK_HERE)
 [![Firefox Add-ons](https://img.shields.io/badge/Firefox%20Add--ons-Install-orange?logo=firefox-browser&logoColor=white&style=for-the-badge)](FIREFOX_AMO_LINK_HERE)
-[![Edge Add-ons](https://img.shields.io/badge/Microsoft%20Edge%20Add--ons-Install-0078D7?logo=microsoft-edge&logoColor=white&style=for-the-badge)](EDGE_ADDONS_LINK_HERE)
+[![Edge Add-ons](https://img.shields.io/badge/Microsoft%20Edge%20Add--ons-Install-0078D7?logo=microsoft-edge&logoColor=white&style=for-the-badge)](EDGE_ADDONS_[https://microsoftedge.microsoft.com/addons/detail/browser-lock-extension/afamppgpkaoacmncochcnbdjffjdbkmo])
 
 ---
 
@@ -57,7 +57,7 @@ browser-lock-extension/
 ## 🚀 Installation (Developer Mode)
 
 ### Chrome / Edge / Brave / Opera
-1. Clone or [download this repo](https://github.com/YOUR_USERNAME/browser-lock-extension/archive/refs/heads/main.zip).
+1. Clone or [download this repo](https://github.com/mrfosu5/browser-lock-extension/archive/refs/heads/main.zip).
 2. Open your browser and go to:
    ```
    chrome://extensions/
@@ -102,4 +102,4 @@ MIT License — feel free to modify and distribute.
 
 ## 👨‍💻 Author
 **Your Name**  
-GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+GitHub: [@mrfosu5](https://github.com/mrfosu5)
